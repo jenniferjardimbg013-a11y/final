@@ -1,0 +1,67 @@
+<%- include('../cabecalho.ejs') %>
+
+<main class="container">
+    <div class="page-header">
+        <h2>Lista de Playlists</h2>
+        <a href="/playlist/add" class="btn btn-success">+ Nova Playlist</a>
+    </div>
+
+    <div class="table-container">
+        <table>
+            <thead>
+                <tr>
+                    <th>Nome da Playlist</th>
+                    <th>Artista</th>
+                    <th>Música Mais Ouvida</th>
+                    <th>Lançamento</th>
+                    <th>Ações</th>
+                </tr>
+                 <%playlist.forEach(playlist => {%>
+            </thead>
+
+            <tbody>
+                <tr>
+                    <td>Pop Hits</td>
+                    <td>Taylor Swift</td>
+                    <td>The Archer</td>
+                    <td>2019</td>
+                    <td><a href="" class="link">Ver Detalhes</a></td>
+                </tr>
+  <%})%>
+                <tr>
+                    <td>Sad Songs</td>
+                    <td>Gracie Abrams</td>
+                    <td>In Between</td>
+                    <td>2024</td>
+                    <td><a href="" class="link">Ver Detalhes</a></td>
+                </tr>
+
+                <tr>
+                    <td>Best of Pop</td>
+                    <td>Justin Bieber</td>
+                    <td>Sorry</td>
+                    <td>2015</td>
+                    <td><a href="" class="link">Ver Detalhes</a></td>
+                </tr>
+
+                <tr>
+                    <td>Heartbreak</td>
+                    <td>Olivia Rodrigo</td>
+                    <td>Drop Dead</td>
+                    <td>2026</td>
+                    <td><a href="" class="link">Ver Detalhes</a></td>
+                </tr>
+
+                <tr>
+                    <td>Clássicos</td>
+                    <td>Adele</td>
+                    <td>Set Fire to the Rain</td>
+                    <td>2011</td>
+                    <td><a href="" class="link">Ver Detalhes</a></td>
+                </tr>
+            </tbody>
+        </table>
+    </div>
+</main>
+
+<%- include('../rodape.ejs') %>
