@@ -198,7 +198,24 @@ table {
 
 thead {
     background-color: #4a2f1f;
-    color: #f8f1e7;
+    color: #f8f1e7;/* Links */
+.link {
+    color: #d6a46b;
+    text-decoration: none;
+    margin-right: 15px;
+}
+
+/* Links */
+.link {
+    color: #d6a46b;
+    text-decoration: none;
+    margin-right: 15px;
+}
+
+.link:hover {
+    text-decoration: underline;
+    color: #f0c48b;
+}
 }
 
 th {

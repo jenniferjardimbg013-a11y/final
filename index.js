@@ -45,13 +45,11 @@ app.post("/genero/add", async (req, res) => {
 });
 
 
-app.get('/genero/edt/:id', async (req, res) => {
+app.get('/genero/edit/:id', async (req, res) => {
+  const genero = await Genero.findById(req.params.id);
 
-const genero = await Genero.findById(req.params.id)
-
-res.render("genero/edt", {genero})
-
-})
+  res.render("genero/edit", { genero });
+});
 
 //  MÚSICA 
 

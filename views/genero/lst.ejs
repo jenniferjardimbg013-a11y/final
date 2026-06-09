@@ -19,6 +19,11 @@
                     <tr>
                         <td><%= genero.nome %></td>
                         <td>
+                            <a href="/genero/edit/<%= genero._id %>"
+                               class="link">
+                                EDITAR
+                            </a>
+
                             <a href="/genero/del/<%= genero._id %>"
                                class="link"
                                onclick="return confirm('Deseja realmente excluir este gênero?')">
