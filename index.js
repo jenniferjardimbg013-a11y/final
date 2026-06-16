@@ -51,6 +51,28 @@ app.get('/genero/edit/:id', async (req, res) => {
   res.render("genero/edit", { genero });
 });
 
+
+app.post('/genero/edit/:id', async (req, res) => {
+  const { nome } = req.body;
+
+  await Genero.findByIdAndUpdate(
+    req.params.id,
+    { nome }
+  );
+
+  res.redirect('/genero/lst');
+});
+
+
+//rota para pesquisar instrumento por nome
+app.post('/genero/lst', async (req, res) => {
+  const { pesquisar } = req.body;
+  const generos = await Genero.find({
+    nome: new RegExp(pesquisar, 'i')
+  });
+  res.render("genero/lst", { generos });
+})
+
 //  MÚSICA 
 
 app.get("/musica/lst", async (req, res) => {
